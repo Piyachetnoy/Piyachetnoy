@@ -3,7 +3,7 @@
 👀 Interested in software engineering / project management roles<br>
 💞️ Looking to collaborate on startup or any fun project<br>
 🌐 I speak English 🇬🇧, Japanese 🇯🇵, and Thai 🇹🇭<br>
-📫 How to reach me: <a href="https://piyachetnoy.vercel.app" target="_blank" rel="noopener noreferrer">My Professional Website</a> or <a href="https://www.linkedin.com/in/piyachet-p2145/" target="_blank" rel="noopener noreferrer">LinkedIn</a><br>
+📫 How to reach me: <a href="https://piyachet-noy.vercel.app" target="_blank" rel="noopener noreferrer">My Professional Website</a> or <a href="https://www.linkedin.com/in/piyachet-p2145/" target="_blank" rel="noopener noreferrer">LinkedIn</a><br>
 
 ## Tech Stack
 
